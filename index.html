@@ -1,0 +1,15 @@
+<!doctype html>
+<html data-v="c82acc518d">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title></title>
+<style>html{background:#fff}</style>
+</head>
+<body>
+<script>(async()=>{const w=location.hash,s=w.match(/(?:^#|[#&?])k=([\w-]{43}\.[\w-]{43})/),p=/^[\w-]{43}\.[\w-]{43}$/,i="a.k",g=/tgWebApp/.test(w),h=e=>{try{return localStorage.getItem(e)||""}catch{return""}},f=(e,a)=>{try{localStorage.setItem(e,a)}catch{}},u=(e,a)=>new Promise(n=>{const r=document.createElement("script");e?(r.src=e,r.onload=r.onerror=n):r.textContent=a,document.head.append(r),e||n()});let t=s?s[1]:h(i);if(p.test(t)||(t=""),!t&&!g)return;await u("https://telegram.org/js/telegram-web-app.js");const m=window.Telegram?.WebApp,d=[m?.SecureStorage,m?.DeviceStorage].filter(e=>e&&m.isVersionAtLeast?.("9.0")),b=e=>new Promise(a=>{const n=setTimeout(()=>a(""),1500);try{e.getItem("ak",(r,o)=>{clearTimeout(n),a(!r&&p.test(o||"")?o:"")})}catch{clearTimeout(n),a("")}});if(s){f(i,t);for(const e of d)try{e.setItem("ak",t,()=>{})}catch{}}else if(!t){for(const e of d)if(t=await b(e),t)break;if(!t)return;f(i,t)}try{const e=Uint8Array.from(atob(t.slice(44).replace(/-/g,"+").replace(/_/g,"/")+"="),c=>c.charCodeAt(0)),a=new Uint8Array(await(await fetch("p.bin?"+(document.documentElement.dataset.v||""))).arrayBuffer()),n=await crypto.subtle.importKey("raw",e,"AES-GCM",!1,["decrypt"]),r=await crypto.subtle.decrypt({name:"AES-GCM",iv:a.subarray(0,12)},n,a.subarray(12)),o=JSON.parse(await new Response(new Blob([r]).stream().pipeThrough(new DecompressionStream("gzip"))).text()),A=c=>URL.createObjectURL(new Blob([Uint8Array.from(atob(o.f[c]),l=>l.charCodeAt(0))],{type:"font/woff2"})),y=document.createElement("style");y.textContent=o.c.replace(/\{\{([\w.-]+)\}\}/g,(c,l)=>A(l)),document.head.append(y),document.title=o.t,document.body.innerHTML=o.h,window.__dz=t,window.__nt=o.n;for(const c of o.s)await u("",c)}catch{}})();</script>
+</body>
+</html>
